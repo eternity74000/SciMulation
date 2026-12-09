@@ -86,7 +86,7 @@ def energy_balance(numerical_temperature, dx, thermal_conductivity, cross_sectio
     for i in range (1, len(heat_transfer_list)):
         local_imbalance_list.append(abs(heat_transfer_list[i-1]-heat_transfer_list[i]))
 
-    maximum_local_imbalance = max(heat_transfer_list)
+    maximum_local_imbalance = max(local_imbalance_list)
 
     heat_transfer_variation = max(heat_transfer_list)-min(heat_transfer_list)
 

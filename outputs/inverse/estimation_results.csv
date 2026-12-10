@@ -1,0 +1,6 @@
+setup,interface_K_per_W,cooling_K_per_W,rank,condition_number,rmse_K,converged,at_bound,local_full_rank
+"Steady, component only (A)",0.25,1.0,1,inf,0.0,True,False,False
+"Steady, component only (B)",0.8,0.45,1,inf,0.0,True,False,False
+"Steady, both sensors",0.5000000000000001,0.7500000000000001,2,3.3699240761388594,0.0,True,False,True
+"Transient, component only",0.5015529208016284,0.7480928582415679,2,5.29649517520645,0.14954808797060407,True,False,True
+"Transient, both sensors",0.5008114612851146,0.7493497249113451,2,2.400231796165552,0.17332943679413823,True,False,True
